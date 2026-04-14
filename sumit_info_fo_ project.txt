@@ -1,0 +1,18 @@
+
+@Table(name = "")
+@Entity
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
+@ToString
+
+
+
+
+for bootsrep see 1)reactstrap
+				  2)react toastify===for notificcation	
+
+
+
+D:\IACSD_March_2022\Project Reference\abdul\project\project\CDAC-Final-Project-Airline-Reservation-System-main\Airline system-frontend
